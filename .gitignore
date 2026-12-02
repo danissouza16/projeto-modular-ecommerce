@@ -14,3 +14,7 @@ Thumbs.db
 # Relatórios exportados pela aplicação (RF10)
 *.txt
 !requirements.txt
+
+# Arquivos de configuração locais de assistentes de IA (cada um mantém o seu)
+CLAUDE.md
+.claude/
