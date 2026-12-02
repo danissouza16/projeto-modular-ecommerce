@@ -10,11 +10,11 @@ Brenno Távora Barbosa · Daniel Santana Souza
 
 | Nº | Módulo | Arquivo | Arquivo de dados | Responsável | Status |
 |---|---|---|---|---|---|
-| — | Main | `main.py` | — | grupo | ✅ menu, catálogo, carrinho, compra e relatórios (26 testes) |
-| 1 | CatalogoProdutos | `modulos/catalogo_produtos.py` | `dados/produtos.json` | Daniel | ✅ pronto (36 testes) |
-| 2 | GerenciadorClientes | `modulos/gerenciador_clientes.py` | `dados/clientes.json` | Pedro | ✅ pronto (34 testes) |
-| 3 | ProcessadorPedidos | `modulos/processador_pedidos.py` | `dados/pedidos.json` | Brenno e Guilherme | ✅ pronto (36 testes) |
-| 4 | RelatoriosVendas | `modulos/relatorios_vendas.py` | — | Matheus | ✅ pronto (37 testes) |
+| — | Main | `main.py` | — | menu, catálogo, carrinho, compra e relatórios (26 testes) |
+| 1 | CatalogoProdutos | `modulos/catalogo_produtos.py` | `dados/produtos.json` | (36 testes) |
+| 2 | GerenciadorClientes | `modulos/gerenciador_clientes.py` | `dados/clientes.json` | (34 testes) |
+| 3 | ProcessadorPedidos | `modulos/processador_pedidos.py` | `dados/pedidos.json` | (36 testes) |
+| 4 | RelatoriosVendas | `modulos/relatorios_vendas.py` | — | (37 testes) |
 
 Dependências (sem ciclos): Main → todos · Clientes, Pedidos e Relatórios → Catálogo ·
 Pedidos → Clientes · Relatórios → Pedidos.
