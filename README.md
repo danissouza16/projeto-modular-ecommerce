@@ -8,8 +8,8 @@ Brenno Távora Barbosa · Daniel Santana Souza
 
 ## Módulos e responsáveis
 
-| Nº | Módulo | Arquivo | Arquivo de dados | Testes
-|---|---|---|---|---|---|
+| Nº | Módulo | Arquivo | Arquivo de dados | Testes |
+|---|---|---|---|---|
 | — | Main | `main.py` | — | menu, catálogo, carrinho, compra e relatórios (26 testes) |
 | 1 | CatalogoProdutos | `modulos/catalogo_produtos.py` | `dados/produtos.json` | (36 testes) |
 | 2 | GerenciadorClientes | `modulos/gerenciador_clientes.py` | `dados/clientes.json` | (34 testes) |
